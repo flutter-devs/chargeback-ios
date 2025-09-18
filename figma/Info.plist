@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Graphik-Bold-Trail.otf</string>
+		<string>Graphik-Light-Trail.otf</string>
+		<string>Graphik-Regular-Trail.otf</string>
+		<string>Graphik-Semibold-Trail.otf</string>
+		<string>Graphik-Medium-Trail.otf</string>
+	</array>
+</dict>
+</plist>
